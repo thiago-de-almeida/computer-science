@@ -1,0 +1,321 @@
+{
+ "source": "https://github.com/ossu/computer-science",
+ "commit": "8f8272b 2026-11-08",
+ "courses": [
+  {
+   "id": "intro-cs-introduction-to-computer-science-and-programming-using-python",
+   "name": "Introduction to Computer Science and Programming using Python",
+   "section": "Intro CS"
+  },
+  {
+   "id": "core-programming-systematic-program-design",
+   "name": "Systematic Program Design",
+   "section": "Core programming"
+  },
+  {
+   "id": "core-programming-class-based-program-design",
+   "name": "Class-based Program Design",
+   "section": "Core programming"
+  },
+  {
+   "id": "core-programming-programming-languages",
+   "name": "Programming Languages",
+   "section": "Core programming"
+  },
+  {
+   "id": "core-programming-object-oriented-design",
+   "name": "Object-Oriented Design",
+   "section": "Core programming"
+  },
+  {
+   "id": "core-programming-software-architecture",
+   "name": "Software Architecture",
+   "section": "Core programming"
+  },
+  {
+   "id": "core-math-calculus-1a-differentiation",
+   "name": "Calculus 1A: Differentiation",
+   "section": "Core math"
+  },
+  {
+   "id": "core-math-calculus-1b-integration",
+   "name": "Calculus 1B: Integration",
+   "section": "Core math"
+  },
+  {
+   "id": "core-math-calculus-1c-coordinate-systems-infinite-series",
+   "name": "Calculus 1C: Coordinate Systems & Infinite Series",
+   "section": "Core math"
+  },
+  {
+   "id": "core-math-mathematics-for-computer-science",
+   "name": "Mathematics for Computer Science",
+   "section": "Core math"
+  },
+  {
+   "id": "cs-tools-the-missing-semester-of-your-cs-education",
+   "name": "The Missing Semester of Your CS Education",
+   "section": "CS Tools"
+  },
+  {
+   "id": "core-systems-build-a-modern-computer-from-first-principles-from-nand-to-tetris",
+   "name": "Build a Modern Computer from First Principles: From Nand to Tetris",
+   "section": "Core systems"
+  },
+  {
+   "id": "core-systems-build-a-modern-computer-from-first-principles-nand-to-tetris-part-ii",
+   "name": "Build a Modern Computer from First Principles: Nand to Tetris Part II",
+   "section": "Core systems"
+  },
+  {
+   "id": "core-systems-operating-systems-three-easy-pieces",
+   "name": "Operating Systems: Three Easy Pieces",
+   "section": "Core systems"
+  },
+  {
+   "id": "core-systems-computer-networking-a-top-down-approach",
+   "name": "Computer Networking: a Top-Down Approach",
+   "section": "Core systems"
+  },
+  {
+   "id": "core-theory-algorithms-design-and-analysis-part-1",
+   "name": "Algorithms: Design and Analysis, Part 1",
+   "section": "Core theory"
+  },
+  {
+   "id": "core-theory-algorithms-design-and-analysis-part-2",
+   "name": "Algorithms: Design and Analysis, Part 2",
+   "section": "Core theory"
+  },
+  {
+   "id": "core-security-cybersecurity-fundamentals",
+   "name": "Cybersecurity Fundamentals",
+   "section": "Core security"
+  },
+  {
+   "id": "core-security-principles-of-secure-coding",
+   "name": "Principles of Secure Coding",
+   "section": "Core security"
+  },
+  {
+   "id": "core-security-identifying-security-vulnerabilities",
+   "name": "Identifying Security Vulnerabilities",
+   "section": "Core security"
+  },
+  {
+   "id": "core-security-identifying-security-vulnerabilities-in-c-c-programming",
+   "name": "Identifying Security Vulnerabilities in C/C++ Programming",
+   "section": "Core security"
+  },
+  {
+   "id": "core-security-exploiting-and-securing-vulnerabilities-in-java-applications",
+   "name": "Exploiting and Securing Vulnerabilities in Java Applications",
+   "section": "Core security"
+  },
+  {
+   "id": "core-applications-databases-modeling-and-theory",
+   "name": "Databases: Modeling and Theory",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-applications-databases-relational-databases-and-sql",
+   "name": "Databases: Relational Databases and SQL",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-applications-databases-semistructured-data",
+   "name": "Databases: Semistructured Data",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-applications-machine-learning",
+   "name": "Machine Learning",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-applications-computer-graphics",
+   "name": "Computer Graphics",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-applications-software-engineering-introduction",
+   "name": "Software Engineering: Introduction",
+   "section": "Core applications"
+  },
+  {
+   "id": "core-ethics-ethics-technology-and-engineering",
+   "name": "Ethics, Technology and Engineering",
+   "section": "Core ethics"
+  },
+  {
+   "id": "core-ethics-introduction-to-intellectual-property",
+   "name": "Introduction to Intellectual Property",
+   "section": "Core ethics"
+  },
+  {
+   "id": "core-ethics-data-privacy-fundamentals",
+   "name": "Data Privacy Fundamentals",
+   "section": "Core ethics"
+  },
+  {
+   "id": "advanced-programming-parallel-programming",
+   "name": "Parallel Programming",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-programming-compilers",
+   "name": "Compilers",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-programming-introduction-to-haskell",
+   "name": "Introduction to Haskell",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-programming-learn-prolog-now",
+   "name": "Learn Prolog Now!",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-programming-software-debugging",
+   "name": "Software Debugging",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-programming-software-testing",
+   "name": "Software Testing",
+   "section": "Advanced programming"
+  },
+  {
+   "id": "advanced-systems-computation-structures-1-digital-circuits",
+   "name": "Computation Structures 1: Digital Circuits",
+   "section": "Advanced systems"
+  },
+  {
+   "id": "advanced-systems-computation-structures-2-computer-architecture",
+   "name": "Computation Structures 2: Computer Architecture",
+   "section": "Advanced systems"
+  },
+  {
+   "id": "advanced-systems-computation-structures-3-computer-organization",
+   "name": "Computation Structures 3: Computer Organization",
+   "section": "Advanced systems"
+  },
+  {
+   "id": "advanced-theory-theory-of-computation",
+   "name": "Theory of Computation",
+   "section": "Advanced theory"
+  },
+  {
+   "id": "advanced-theory-computational-geometry",
+   "name": "Computational Geometry",
+   "section": "Advanced theory"
+  },
+  {
+   "id": "advanced-theory-algorithmic-game-theory",
+   "name": "Algorithmic Game Theory",
+   "section": "Advanced theory"
+  },
+  {
+   "id": "advanced-information-security-web-security-fundamentals",
+   "name": "Web Security Fundamentals",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-information-security-security-governance-compliance",
+   "name": "Security Governance & Compliance",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-information-security-digital-forensics-concepts",
+   "name": "Digital Forensics Concepts",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-information-security-secure-software-development-requirements-design-and-reuse",
+   "name": "Secure Software Development: Requirements, Design, and Reuse",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-information-security-secure-software-development-implementation",
+   "name": "Secure Software Development: Implementation",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-information-security-secure-software-development-verification-and-more-specialize",
+   "name": "Secure Software Development: Verification and More Specialized Topics",
+   "section": "Advanced Information Security"
+  },
+  {
+   "id": "advanced-math-essence-of-linear-algebra",
+   "name": "Essence of Linear Algebra",
+   "section": "Advanced math"
+  },
+  {
+   "id": "advanced-math-linear-algebra",
+   "name": "Linear Algebra",
+   "section": "Advanced math"
+  },
+  {
+   "id": "advanced-math-introduction-to-numerical-methods",
+   "name": "Introduction to Numerical Methods",
+   "section": "Advanced math"
+  },
+  {
+   "id": "advanced-math-introduction-to-formal-logic",
+   "name": "Introduction to Formal Logic",
+   "section": "Advanced math"
+  },
+  {
+   "id": "advanced-math-probability",
+   "name": "Probability",
+   "section": "Advanced math"
+  },
+  {
+   "id": "final-project-fullstack-open",
+   "name": "Fullstack Open",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-modern-robotics",
+   "name": "Modern Robotics",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-data-mining-specialization",
+   "name": "Data Mining (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-big-data-specialization",
+   "name": "Big Data (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-internet-of-things-specialization",
+   "name": "Internet of Things (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-cloud-computing-specialization",
+   "name": "Cloud Computing (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-data-science-specialization",
+   "name": "Data Science (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-functional-programming-in-scala-specialization",
+   "name": "Functional Programming in Scala (Specialization)",
+   "section": "Final project"
+  },
+  {
+   "id": "final-project-game-design-and-development-with-unity-2020-specialization",
+   "name": "Game Design and Development with Unity 2020 (Specialization)",
+   "section": "Final project"
+  }
+ ]
+}
